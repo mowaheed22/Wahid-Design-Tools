@@ -1,0 +1,30 @@
+# Reference and work documents: never saved to this repository
+*.pdf
+*.xls
+*.xlsx
+*.xlsm
+*.mcdx
+*.doc
+*.docx
+*.dotx
+*.dwg
+*.sga
+*.edb
+scratch/
+tmp/
+references/
+
+# Exception: report and drawing templates the tools need (Wahid's own only)
+!tools/*/templates/*.docx
+!tools/*/templates/*.dotx
+!tools/*/templates/*.xlsx
+
+# Python and editor clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
