@@ -1,9 +1,15 @@
 # Rules for this repository
 
-- This repository is built independently from public sources only. Never
-  copy, read for reference, or port code, tests, templates or data from any
-  other repository or from any employer's or client's files. Methods come from
-  the standards and published references listed in `PROVENANCE.md`.
+- This repository and its tools are developed and authorised by Wahid
+  Elgohary. They do not use confidential material belonging to anyone else:
+  no other repository, and no employer's or client's files, templates or
+  project data, unless Wahid has written permission and it is recorded in
+  `PROVENANCE.md`. Never copy, read for reference, or port code, tests,
+  templates or data from such sources.
+- Allowed sources: published standards and references (cite the clause or
+  page; use the method, but don't reproduce their text or tables beyond what
+  the calculation needs), Wahid's own material, and material Wahid has
+  permission to use. Record each one in `PROVENANCE.md`.
 - No design value is ever produced by Claude. Every number in an output comes
   from tool code that is tested against hand-checked worked examples.
 - Work on a `<tool>/<short-name>` branch from `beta`; merge into `beta` by
