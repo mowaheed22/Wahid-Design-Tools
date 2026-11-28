@@ -17,8 +17,17 @@ Status meanings: **Development** (author only), **Trial** (named users,
 outputs reviewed case by case), **Released** (general use, outputs checked
 and signed as normal), **Withdrawn** (do not use).
 
-All outputs are **FOR CHECKING** until checked and signed by a qualified
-engineer.
+What needs checking depends on the tool's status:
+
+- **Development and Trial:** the calculations themselves are not yet
+  approved, so every output is marked **FOR CHECKING**.
+- **Released:** the calculations are approved and are not re-checked on each
+  job. Each output states the tool version it came from. What is checked on
+  each job is what went into the tool and how it was used: the inputs
+  (especially anything Claude read from drawings or other documents), that
+  the element is within the tool's stated scope and limits, and anything
+  Claude did outside the code. The design engineer then signs the job as
+  normal.
 
 ## Layout
 
